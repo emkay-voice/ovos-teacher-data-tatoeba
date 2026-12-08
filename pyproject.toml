@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-teacher-data-tatoeba"
+version = "0.1.0a1"
+description = "Short example sentences in every Emkay language from Tatoeba – a word in use, with what it says in the child's own language – as data for Emkay's teachers. Offline, nothing sent anywhere."
+readme = "README.md"
+license = {text = "CC-BY-2.0-FR"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.9"
+keywords = ["ovos", "openvoiceos", "emkay", "sentences", "tatoeba", "examples", "vocabulary", "education", "data"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-teacher-data-tatoeba"
+Issues = "https://github.com/emkay-voice/ovos-teacher-data-tatoeba/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+
+[project.entry-points."ovos.teacher.data"]
+tatoeba = "ovos_teacher_data_tatoeba:DATA"
+
+[tool.setuptools]
+packages = ["ovos_teacher_data_tatoeba"]
+
+[tool.setuptools.package-data]
+ovos_teacher_data_tatoeba = ["data/*.tsv.gz"]
