@@ -48,6 +48,10 @@ language – the language teacher's `locale/<lang>/course_basics.csv`. Then:
 python tools/build.py <tatoeba folder> <words folder> ovos_teacher_data_tatoeba/data
 ```
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Teachers](https://github.com/orgs/emkay-voice/discussions/categories/teachers) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-teacher-data-tatoeba/issues).
+
 ## License
 
 The data: **CC BY 2.0 FR** – see [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
