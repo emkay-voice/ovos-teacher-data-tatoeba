@@ -1,4 +1,4 @@
-# Example sentences from Tatoeba – data for Emkay's teachers
+# <img src='https://raw.githubusercontent.com/emkay-voice/design/main/icons/data-sentences.png' card_color='#37474F' width='50' height='50' style='vertical-align:bottom'/> Example sentences from Tatoeba – data for Emkay's teachers
 
 > **Concept** – an idea being tried out: built, but not yet used day to day.
 
